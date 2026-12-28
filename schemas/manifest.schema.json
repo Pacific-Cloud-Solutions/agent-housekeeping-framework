@@ -1,0 +1,148 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AHF single-owner audit claim v1; no execution authority",
+  "type": "object",
+  "properties": {
+    "version": {
+      "type": "integer",
+      "const": 1
+    },
+    "machine": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_-]{0,47}$"
+    },
+    "owner": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_-]{0,47}$"
+    },
+    "artifact": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_-]{0,47}$"
+    },
+    "project": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_-]{0,47}$"
+    },
+    "task": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_-]{0,47}$"
+    },
+    "state": {
+      "enum": [
+        "ACTIVE",
+        "PROTECTED",
+        "REVIEW_REQUIRED",
+        "DISPOSABLE"
+      ]
+    },
+    "kind": {
+      "enum": [
+        "build",
+        "temporary",
+        "dependencies",
+        "workspace",
+        "original",
+        "other"
+      ]
+    },
+    "last_use": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$",
+      "format": "date-time"
+    },
+    "changed": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$",
+      "format": "date-time"
+    },
+    "retired": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$",
+      "format": "date-time"
+    },
+    "assessed": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$",
+      "format": "date-time"
+    },
+    "expires": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$",
+      "format": "date-time"
+    },
+    "rebuild_verified": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "native_managed": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "active_consumer": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "protected_descendant": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "exclusive": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "recovery_ref": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[a-z][a-z0-9_-]{0,47}$"
+    }
+  },
+  "required": [
+    "version",
+    "machine",
+    "owner",
+    "artifact",
+    "project",
+    "task",
+    "state",
+    "kind",
+    "last_use",
+    "changed",
+    "retired",
+    "assessed",
+    "expires",
+    "rebuild_verified",
+    "native_managed",
+    "active_consumer",
+    "protected_descendant",
+    "exclusive",
+    "recovery_ref"
+  ],
+  "additionalProperties": false
+}

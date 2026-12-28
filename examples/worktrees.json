@@ -1,0 +1,9 @@
+{
+  "as_of":"2026-01-15T12:00:00Z", "coverage":"complete",
+  "trees":[
+    {"id":"form-fix","created":"2026-01-15T08:00:00Z","activity":"2026-01-15T11:00:00Z","pr":"merged","human_merge":true,"landed":true,"released":true,"clear":true,"managed":false},
+    {"id":"testing","created":"2026-01-01T08:00:00Z","activity":"2026-01-15T10:00:00Z","pr":"open","human_merge":false,"landed":false,"released":false,"clear":true,"managed":false},
+    {"id":"experiment","created":"2026-01-01T08:00:00Z","activity":"2026-01-08T12:00:00Z","pr":"abandoned","human_merge":false,"landed":false,"released":true,"clear":true,"managed":false},
+    {"id":"release-proof","created":"2026-01-01T08:00:00Z","activity":"2026-01-12T11:00:00Z","pr":"merged","human_merge":true,"landed":true,"released":true,"clear":false,"managed":false}
+  ]
+}

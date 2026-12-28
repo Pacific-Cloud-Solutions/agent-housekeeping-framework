@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "machine": "builder",
+  "owner": "web",
+  "artifact": "preview",
+  "project": "example",
+  "task": "demo",
+  "state": "DISPOSABLE",
+  "kind": "build",
+  "last_use": "2026-01-01T00:00:00Z",
+  "changed": "2026-01-02T00:00:00Z",
+  "retired": "2026-01-03T00:00:00Z",
+  "assessed": "2026-01-12T00:00:00Z",
+  "expires": "2026-01-14T00:00:00Z",
+  "rebuild_verified": true,
+  "native_managed": false,
+  "active_consumer": true,
+  "protected_descendant": false,
+  "exclusive": false,
+  "recovery_ref": "recipe-a"
+}
